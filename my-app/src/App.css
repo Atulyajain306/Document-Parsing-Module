@@ -1,0 +1,42 @@
+
+.Title{
+   text-align: center;
+   font-size: xx-large;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-weight: bold;
+   color:rgb(28, 27, 27);
+
+}
+.ww{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   position: relative;
+   top: 60px;
+}
+.upload-icon{
+  width: 1000px;
+  height: 500px;
+  cursor: pointer;
+  border: 3px solid black;
+  border-radius: 3%;
+  padding: 10px;
+  
+}
+
+.ss{
+  cursor: pointer;
+  position: relative;
+  background-color: rgb(32, 32, 247);
+  padding: 10px 15px;
+  font-size: large;
+  color: white;
+  border: white;
+  border-radius: 10px;
+  font-weight:medium;
+  top: 40px;
+}
+
+.ss:hover{
+   background-color: rgb(51, 51, 246);
+}

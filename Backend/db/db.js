@@ -1,4 +1,4 @@
-import mongoose from "mongoose"
+const mongoose=require("mongoose");
 const dbconnection=()=>{
    mongoose
    .connect(process.env.MongoDB_URI)
@@ -6,4 +6,4 @@ const dbconnection=()=>{
    .catch(err => console.log(err.message));  
 }
 
-export default dbconnection
+module.exports = dbconnection;

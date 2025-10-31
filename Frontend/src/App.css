@@ -2,7 +2,7 @@
 .Title{
    text-align: center;
    font-size: xx-large;
-   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-family: "Fairwater Script", cursive;
    font-weight: bold;
    color:rgb(28, 27, 27);
 
@@ -26,7 +26,8 @@
 
 .ss{
   cursor: pointer;
-  position: relative;
+  position:absolute;
+  top:550px;
   background-color: rgb(32, 32, 247);
   padding: 10px 15px;
   font-size: large;
@@ -34,9 +35,28 @@
   border: white;
   border-radius: 10px;
   font-weight:medium;
-  top: 40px;
+  
 }
 
 .ss:hover{
    background-color: rgb(51, 51, 246);
+}
+
+.spinner {
+  margin-right: 8px;          /* small gap before text */
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 1.2em;           /* adjust size if needed */
+  color: white;               /* match your button text color */
+}
+
+/* Keyframes for infinite rotation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
